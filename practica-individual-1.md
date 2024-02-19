@@ -1,0 +1,1 @@
+He anat al meu perfil, a setting, developer settings, personal acces token i he creat el token classic, he guardat la clau al Bas i amb una foto al mòbil. 
