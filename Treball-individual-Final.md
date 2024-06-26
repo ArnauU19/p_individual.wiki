@@ -1,5 +1,5 @@
 Introducció:
-El meu treball final té els 2 modes de joc i configuracions a opcions per modificar aquests 2 i estils apropiats pels menús.
+El meu treball final té els 2 modes de joc i configuracions a opcions per modificar aquests 2, també té els estils apropiats pels menús.
 
 Descripció del disseny del joc:
 Quan dones a l'opció de jugar del menú, se t'obre un nou menú amb els 2 modes de joc, mode 1 i mode 2, quan li dones a un mode també li passes un bool a memeory.js, gràcies a aquest bool, s'activen i desactiven mètodes per cada mode. 
